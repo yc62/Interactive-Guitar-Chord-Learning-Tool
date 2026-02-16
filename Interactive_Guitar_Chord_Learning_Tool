@@ -1,13 +1,11 @@
 """
-CS 108 - Final Project
-
 Interactive Guitar Chord Learning Tool
 
 This module is to make an interactive guitar chord learning application using a GUI.
 It allows users to select a chord, visualize the chord diagram, hear the chord sound,
 and see suggested chord progressions.
 
-@author: John Cho (yc62) and my Tutor
+@author: John Cho
 @date: Spring, 2025
 """
 
